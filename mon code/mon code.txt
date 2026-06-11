@@ -1,0 +1,238 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Des Fils et des Pages - Livres sur la Soie</title>
+    <style>
+        /* Variables de couleur et thèmes */
+        :root {
+            --bg-color: #f9f6f0; /* Blanc cassé, doux comme de la soie brute */
+            --text-dark: #2c2c2c;
+            --accent-color: #d4a373; /* Teinte dorée/soyeuse discrète */
+            --card-bg: #ffffff;
+            --radius-main: 24px; /* Formes très arrondies */
+            --radius-sub: 12px;
+        }
+
+        /* Réinitialisation de base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        /* Conteneur principal */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* En-tête */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            color: #777;
+            font-size: 1.1rem;
+        }
+
+        /* Section des catégories */
+        .category-section {
+            margin-bottom: 60px;
+        }
+
+        .category-title {
+            font-size: 1.6rem;
+            font-weight: 400;
+            margin-bottom: 25px;
+            padding-left: 15px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        /* Grille de livres */
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        /* Carte de livre - Style minimaliste et arrondi */
+        .book-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-main);
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .book-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+        }
+
+        .book-cover-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #f0f0f0;
+            border-radius: var(--radius-sub);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            border: 1px dashed #ddd;
+        }
+
+        .book-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .book-author {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+        }
+
+        .book-desc {
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        /* Bouton arrondi */
+        .btn-more {
+            display: inline-block;
+            text-align: center;
+            background: var(--bg-color);
+            color: var(--text-dark);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: var(--radius-sub);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .btn-more:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* Pied de page */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #aaa;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>Des Fils & des Pages</h1>
+            <p>Le répertoire de référence des ouvrages dédiés à l'art de la soie</p>
+        </header>
+
+        <section class="category-section">
+            <h2 class="category-title">Histoire & Sériciculture</h2>
+            <div class="books-grid">
+                
+                <div class="book-card">
+                    <div>
+                        <div class="book-cover-placeholder">Emplacement Couverture</div>
+                        <h3 class="book-title">La Route de la Soie</h3>
+                        <p class="book-author">Par Jean-Pierre Drège</p>
+                        <p class="book-desc">Un voyage historique et géographique à travers les pistes caravanières qui ont relié l'Orient à l'Occident.</p>
+                    </div>
+                    <a href="#" class="btn-more">Voir les détails</a>
+                </div>
+
+                <div class="book-card">
+                    <div>
+                        <div class="book-cover-placeholder">Emplacement Couverture</div>
+                        <h3 class="book-title">Le Ver à Soie : Élevage</h3>
+                        <p class="book-author">Par Henriette Walter</p>
+                        <p class="book-desc">Un traité complet et accessible sur la sériciculture, du cycle de la chenille jusqu'au cocon.</p>
+                    </div>
+                    <a href="#" class="btn-more">Voir les détails</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="category-section">
+            <h2 class="category-title">Techniques & Tissage</h2>
+            <div class="books-grid">
+                
+                <div class="book-card">
+                    <div>
+                        <div class="book-cover-placeholder">Emplacement Couverture</div>
+                        <h3 class="book-title">Le Tissage Jacquard</h3>
+                        <p class="book-author">Par Marie-Louise Dupont</p>
+                        <p class="book-desc">Analyse technique des métiers lyonnais et des secrets de fabrication des étoffes façonnées.</p>
+                    </div>
+                    <a href="#" class="btn-more">Voir les détails</a>
+                </div>
+
+                <div class="book-card">
+                    <div>
+                        <div class="book-cover-placeholder">Emplacement Couverture</div>
+                        <h3 class="book-title">Teintures Naturelles sur Soie</h3>
+                        <p class="book-author">Par Michel Garcia</p>
+                        <p class="book-desc">Guide pratique pour fixer les pigments végétaux sur la fibre de soie en respectant l'environnement.</p>
+                    </div>
+                    <a href="#" class="btn-more">Voir les détails</a>
+                </div>
+
+                <div class="book-card">
+                    <div>
+                        <div class="book-cover-placeholder">Emplacement Couverture</div>
+                        <h3 class="book-title">Peinture sur Soie</h3>
+                        <p class="book-author">Par Karine Saby</p>
+                        <p class="book-desc">Techniques de base et avancées pour maîtriser le serti à la gutta et les effets de sel.</p>
+                    </div>
+                    <a href="#" class="btn-more">Voir les détails</a>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 - Bibliothèque de la Soie. Design épuré.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
